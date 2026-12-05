@@ -152,7 +152,7 @@
       <path fill-rule="evenodd" d="M8 1.5a6.5 6.5 0 100 13 6.5 6.5 0 000-13zM0 8a8 8 0 1116 0A8 8 0 010 8zm9 3a1 1 0 11-2 0 1 1 0 012 0zm-.25-6.25a.75.75 0 00-1.5 0v3.5a.75.75 0 001.5 0v-3.5z"/>
     </svg></g>
       <text class="stat-label" x="24" y="16.75">Total Issues</text>
-      <text class="stat-value" x="256" y="16.75" text-anchor="end">51</text>
+      <text class="stat-value" x="256" y="16.75" text-anchor="end">59</text>
     </g>
   </g>
   <g transform="translate(0, 122.5)">
@@ -190,6 +190,6 @@
     <rect width="108" height="130" rx="12" fill="#FAFAFA" stroke="#E6E7EA" />
     <text x="54" y="28" text-anchor="middle" class="eyebrow">Rank</text>
     <text x="54" y="78" text-anchor="middle" class="rank-value">B+</text>
-    <text x="54" y="108" text-anchor="middle" class="meta">SCORE 961</text>
+    <text x="54" y="108" text-anchor="middle" class="meta">SCORE 973</text>
   </g>
 </svg>
